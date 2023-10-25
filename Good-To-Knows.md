@@ -4,7 +4,7 @@ The power of Pihole as a DNS Sinkhole is by blocking domains that are associated
 
 ## Uh Oh! Another Youtube Crack Down
 
-Youtube is going to block the video player on their website from running if they detect that you are using adblock add-on. Fortunately there are open source alternatives for you to watch your favorite content creators. Check out
+Youtube is going to block the video player on their website from running if they detect that you are using an adblock add-on. Fortunately there are open source alternatives for you to watch your favorite content creators. Check out
 
 - [invidious homepage](https://invidious.io/) 
 - [invidious instances*](https://docs.invidious.io/instances/)   
